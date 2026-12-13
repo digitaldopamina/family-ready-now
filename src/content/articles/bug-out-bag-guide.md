@@ -46,7 +46,7 @@ This distinction matters: your home kit can hold heavy canned goods, a full-size
 
 **Purification (critical — this extends your range indefinitely):**
 - Sawyer Squeeze filter or LifeStraw: filters up to 100,000 gallons, weighs 3 oz
-- Water purification tablets (Aquatabs): backup, 50 tabs = 50 liters treated
+- **Water disinfection tablets (backup)**: Follow the directions on your product’s label for how much water to treat and how long to wait before drinking.
 - Stainless steel 32oz bottle: can boil water over fire as last resort
 
 The filter makes you independent of your stored water. You can refill from streams, ponds, or any available source.

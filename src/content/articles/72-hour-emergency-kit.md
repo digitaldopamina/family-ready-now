@@ -50,7 +50,7 @@ Food-grade plastic containers in 5- or 7-gallon sizes are the most practical sol
 Commercial bottled water works well too. Watch the expiration date — not because the water truly "goes bad," but because plastic can leach into water over time.
 
 **Alternatives:**
-- **Water purification tablets** (Aquatabs, Potable Aqua): make creek or rain water potable. Effective against bacteria and viruses, less so against parasites.
+- **Water disinfection tablets**: Follow the directions on your product’s label for how much water to treat and how long to wait before drinking.
 - **Portable water filters** (LifeStraw, Sawyer Squeeze): filter up to 100,000 gallons before wearing out. A LifeStraw costs about $20 and can save you if your reserves run out.
 - **Gravity filter** (Berkey): more expensive ($250–$500), but can filter river water, rainwater, and contaminated tap water. A solid investment for long-term preparedness.
 
